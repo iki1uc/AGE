@@ -2,51 +2,113 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<title>AGE · SEED ⟁</title>
+<title>AGE · GEO-Modular · INDEX</title>
 
 <style>
-body { background:#000; color:#0f0; font-family:Consolas; padding:40px; }
-h1 { color:#6cf; }
-pre { background:#111; padding:20px; border-left:3px solid #6cf; }
-
-#age {
-    width: 360px;
-    height: 360px;
-    margin: 40px auto;
-    border: 3px solid #6cf;
-    border-radius: 12px;
-}
+body { background:#000; color:#0f0; font-family:Consolas, monospace; padding:20px; }
+h1, h2 { color:#6cf; }
+a { color:#6cf; display:block; margin:6px 0; font-size:18px; }
+hr { border:1px solid #333; margin:25px 0; }
+pre { background:#111; padding:12px; border:1px solid #333; }
 </style>
 </head>
 
 <body>
 
-<h1>AGE · FRAME</h1>
-<div id="age"></div>
+<h1>AGE · GEO-Modular</h1>
+<p>SEED ⟁ ist Ursprung. AGE ist ein einzelner Alterswert: VALUE.</p>
 
-<pre id="out">Lade AGE…</pre>
+<hr>
 
-<script>
-// =========================
-//  SEED · Ursprung
-// =========================
-const SEED = "⟁";
+<h2>AGE‑Status</h2>
+<pre id="age-out">Lade…</pre>
 
-// =========================
-//  AGE · ein Alterswert
-// =========================
-const AGE = {
-    id: SEED,
-    value: 0,
-    desc: "Einzelner Alterswert"
-};
+<script type="module">
+import { AGE } from "./AGE.js";
 
-// =========================
-//  Ausgabe
-// =========================
-document.getElementById("out").textContent =
-    JSON.stringify(AGE, null, 2);
+// Beispiel: zwei AGE‑Werte vergleichen
+const A = { value: 7, name: "Modul A" };
+const B = { value: 9, name: "Modul B" };
+
+const evalData = AGE(A, B);
+
+document.getElementById("age-out").innerHTML =
+    JSON.stringify(evalData, null, 2);
 </script>
+
+<hr>
+
+<h2>Struktur‑Module</h2>
+<a href="./ID.html">ID.html</a>
+<a href="./index.html">index.html</a>
+
+<hr>
+
+<h2>AGE‑CSV‑Module</h2>
+<a href="./punkt-alter-code-9.csv">punkt-alter-code-9.csv</a>
+<a href="./modul-kern-3.csv">modul-kern-3.csv</a>
+<a href="./modul-funktion-3.csv">modul-funktion-3.csv</a>
+<a href="./modul-score-7.csv">modul-score-7.csv</a>
+<a href="./modul-marktrolle-12.csv">modul-marktrolle-12.csv</a>
+<a href="./tp-marktrolle-5.csv">tp-marktrolle-5.csv</a>
+<a href="./nr-name-6.csv">nr-name-6.csv</a>
+
+<hr>
+
+<h2>GEO‑Kompatibilität</h2>
+<a href="./geo-form-kompatibel-mit-3.csv">geo-form-kompatibel-mit-3.csv</a>
+<a href="./raum-symbol-7.csv">raum-symbol-7.csv</a>
+
+<hr>
+
+<h2>Achsen & Ebenen</h2>
+<a href="./achse-bedeutung-8.csv">achse-bedeutung-8.csv</a>
+<a href="./achse-bedeutung-10.csv">achse-bedeutung-10.csv</a>
+<a href="./ebene-bedeutung-6.csv">ebene-bedeutung-6.csv</a>
+<a href="./ebene-bedeutung-6 (1).csv">ebene-bedeutung-6 (1).csv</a>
+<a href="./ebene-gruppe-3.csv">ebene-gruppe-3.csv</a>
+
+<hr>
+
+<h2>Stationen</h2>
+<a href="./station-buchstabe-10.csv">station-buchstabe-10.csv</a>
+<a href="./station-buchstabe-10 (1).csv">station-buchstabe-10 (1).csv</a>
+<a href="./neue-station-buchstabe-3.csv">neue-station-buchstabe-3.csv</a>
+
+<hr>
+
+<h2>Schichten</h2>
+<a href="./schicht-aufgabe-4.csv">schicht-aufgabe-4.csv</a>
+<a href="./schicht-aufgabe-6.csv">schicht-aufgabe-6.csv</a>
+
+<hr>
+
+<h2>Schnittstellen</h2>
+<a href="./schnittstelle-bandbreite-6.csv">schnittstelle-bandbreite-6.csv</a>
+
+<hr>
+
+<h2>Datei‑Inhalte</h2>
+<a href="./datei-inhalt-10.csv">datei-inhalt-10.csv</a>
+<a href="./datei-inhalt-12.csv">datei-inhalt-12.csv</a>
+
+<hr>
+
+<h2>Status</h2>
+<p>Diese INDEX.html nutzt:</p>
+<ul>
+<li>AGE.js</li>
+<li>alle CSV‑Module</li>
+<li>alle GEO‑Kompatibilitäten</li>
+<li>alle Achsen‑Tabellen</li>
+<li>alle Ebenen‑Tabellen</li>
+<li>alle Stationen</li>
+<li>alle Schichten</li>
+<li>alle Schnittstellen</li>
+<li>alle Datei‑Inhalte</li>
+</ul>
+
+<p>Keine neuen Dateien. Nur Integration.</p>
 
 </body>
 </html>
